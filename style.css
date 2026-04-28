@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+html{
+      scroll-behavior: smooth;
+}
+
+body {
+    background: #020617;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b") center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(2,6,23,0.8);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.hero-content a {
+    padding: 12px 30px;
+    text-decoration: none;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero .scale:hover {
+    transform: scale(1.1);
+}
+
+/* FEATURES */
+.features {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.cards img{
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 15px 15px 0 0;
+}
+.card h3{
+    padding-bottom: 30px;
+}
+.cards a{
+    text-decoration: none;
+    color: #000000;
+    background-color: #505a86;
+    padding: 5px 18px;
+    border-radius: 8px;
+}
+.cards a:hover{
+    background-color: #47b9f7;
+
+}
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 0px 0 30px;
+    width: 280px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 20px #38bdf8;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 20px;
+    text-align: center;
+    background: #020617;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    color: #94a3b8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #64748b;
+}
+
+
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+  padding: 80px 20px;
+  background: #0a0f1c;
+  color: #fff;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #00e5ff;
+}
+
+.contact p {
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: #111a2e;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1px solid #00e5ff;
+  box-shadow: 0 0 10px #00e5ff44;
+}
+
+/* Textarea */
+.contact-form textarea {
+  min-height: 150px;
+  resize: none;
+}
+
+/* Button */
+.contact-form button {
+  padding: 12px;
+  background: linear-gradient(90deg, #00e5ff, #0077ff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.contact-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00e5ff66;
+}
